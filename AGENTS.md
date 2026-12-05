@@ -1,0 +1,2 @@
+# Agent instructions
+Follow shared studio standards at https://github.com/joecoulombebiz-tech/stay-wild-games/tree/main/standards . Build one polished office slice first. Routine creative decisions preapproved; do not request individual art approvals. No spending or public release without owner approval. Validate real assets and phone gameplay; never claim uploads or integration without verification. Keep scope inexpensive.
